@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us - Evergreen High</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">🏫 Evergreen High</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+          <li class="nav-item"><a class="nav-link" href="academics.html">Academics</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Portals</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="student.html">Student</a></li>
+              <li><a class="dropdown-item" href="teacher.html">Teacher</a></li>
+              <li><a class="dropdown-item" href="admin.html">Admin</a></li>
+            </ul>
+          </li>
+        </ul>
+        <div class="d-flex gap-2">
+          <button class="btn btn-outline-secondary" data-toggle-theme>Dark/Light</button>
+          <a class="btn btn-gradient" href="admissions.html">Apply Now</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="py-5 hero hero-cover" style="--hero-img: url('https://images.unsplash.com/photo-1519455953755-af066f52f1ea?q=80&w=1600&auto=format');">
+    <div class="container">
+      <h1 class="fw-bold mb-2">About Evergreen High</h1>
+      <p class="text-muted-2 mb-0">Vision, mission, history, leadership, and our dedicated faculty.</p>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card p-4 h-100 shadow-soft">
+            <h3>Our Vision</h3>
+            <p>To nurture responsible, lifelong learners who excel academically and contribute positively to society.</p>
+            <h3 class="mt-4">Our Mission</h3>
+            <p>Provide a safe, inclusive, and innovative environment that inspires curiosity, creativity, and character.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card p-4 h-100 shadow-soft">
+            <h3>Our History</h3>
+            <p>Founded in 1998, Evergreen High has grown into a vibrant community known for academic excellence and holistic development.</p>
+            <ul class="small text-muted-2 mb-0">
+              <li>1998: Inaugural batch of 120 students</li>
+              <li>2008: First national-level science fair winners</li>
+              <li>2018: New sports complex and STEM labs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-1">
+        <div class="col-lg-4">
+          <div class="card p-4 h-100 shadow-soft">
+            <h3>Principal's Message</h3>
+            <p>"At Evergreen, we value both rigor and kindness. We encourage every learner to explore, question, and grow."</p>
+            <div class="text-muted-2 small">— Dr. A. Mehra, Principal</div>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="card p-4 h-100 shadow-soft">
+            <h3>Meet Our Faculty</h3>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="border-soft rounded p-3 h-100">
+                  <div class="fw-bold">Ms. Singh</div>
+                  <div class="text-muted-2 small">Mathematics | Grade 9-12</div>
+                  <p class="mb-0 small">10+ years experience in competitive math coaching.</p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="border-soft rounded p-3 h-100">
+                  <div class="fw-bold">Mr. Chen</div>
+                  <div class="text-muted-2 small">Physics | Grade 11-12</div>
+                  <p class="mb-0 small">Passionate about experiments and research-based learning.</p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="border-soft rounded p-3 h-100">
+                  <div class="fw-bold">Ms. Patel</div>
+                  <div class="text-muted-2 small">English | Grade 6-10</div>
+                  <p class="mb-0 small">Focus on communication, literature, and debate.</p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="border-soft rounded p-3 h-100">
+                  <div class="fw-bold">Mr. Roy</div>
+                  <div class="text-muted-2 small">Computer Science | Grade 9-12</div>
+                  <p class="mb-0 small">Leads coding clubs and robotics initiatives.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-4 footer"><div class="container d-flex justify-content-between"><div class="small">© <span id="year"></span> Evergreen High</div><button class="btn btn-sm btn-outline-secondary" data-toggle-theme>Toggle Theme</button></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery - Evergreen High</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">🏫 Evergreen High</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+          <li class="nav-item"><a class="nav-link" href="academics.html">Academics</a></li>
+          <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex gap-2"><button class="btn btn-outline-secondary" data-toggle-theme>Dark/Light</button></div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="py-5 hero hero-cover" style="--hero-img: url('https://images.unsplash.com/photo-1519340241574-2cec6aef0c01?q=80&w=1600&auto=format');"><div class="container"><h1 class="fw-bold mb-2">Gallery</h1><p class="text-muted-2 mb-0">Events, programs, and achievements.</p></div></header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-3 gallery-grid">
+        <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=800&auto=format" alt="Classroom" /></div>
+        <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1519340241574-2cec6aef0c01?q=80&w=800&auto=format" alt="Library" /></div>
+        <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=800&auto=format" alt="Sports" /></div>
+        <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1519455953755-af066f52f1ea?q=80&w=800&auto=format" alt="Art" /></div>
+        <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?q=80&w=800&auto=format" alt="Lab" /></div>
+        <div class="col-6 col-md-4"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format" alt="Auditorium" /></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="py-4 footer"><div class="container d-flex justify-content-between"><div class="small">© <span id="year"></span> Evergreen High</div><button class="btn btn-sm btn-outline-secondary" data-toggle-theme>Toggle Theme</button></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
